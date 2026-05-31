@@ -1,0 +1,39 @@
+CC0 1.0 Universal — Public Domain Dedication
+
+The novel work in this repository — the encryption pipeline, Mac installer
+(mac-install.py), skin builders (build-skins.py, chaos-build.py,
+generate-samples.py), the comprehensive sprite catalog (docs/sprite-catalog.md),
+the technical documentation (docs/encryption-notes.md, README.md, BLOG_POST.md),
+the Blank skin (transparent PNGs), the Friendly skin (smiley-face design), and
+the bundled CC0 sample shapes in memes-pool-samples/ — is released into the
+public domain.
+
+To the extent possible under law, the author(s) have waived all copyright
+and related or neighboring rights to this work.
+
+You can use, modify, redistribute, sell, fork, or fold this into other
+projects with or without attribution. No warranty.
+
+Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+----
+
+The following are NOT covered by this CC0 dedication and retain their own rights:
+
+- Fantasia's original "No More Hellmari" mod files distributed in the
+  Shitpost skin (img/pictures/*.png in skins/shitpost/) — see Fantasia's
+  original mod on mods.one for terms.
+
+- Peter Griffin and the Family Guy character likeness in the Shitpost skin
+  source images — copyright Fox / The Walt Disney Company / Seth MacFarlane.
+  This mod's use is in continuity with the original No More Hellmari mod's
+  fan-use posture; users are responsible for their own redistribution choices.
+
+- OMORI (the game itself) — copyright OMOCAT. This mod modifies a personal
+  copy and does not redistribute any OMORI assets. The encryption key used
+  by the installer is recovered from the user's own installed game at
+  install time, not embedded in this distribution.
+
+- Any user-supplied images placed in memes-pool/ at install time — retain
+  whatever rights they had originally. The Chaos mode framework distributes
+  zero copyrighted images by default; users supply their own pool content.

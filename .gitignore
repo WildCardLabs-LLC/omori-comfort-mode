@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# User-supplied chaos pools (these may contain copyrighted content; never commit)
+memes-pool/
+!memes-pool-samples/
+
+# Generated chaos skin output (contents are seed-deterministic — regenerate, don't commit)
+skins/chaos/
+!skins/chaos/.gitkeep
+
+# Chaos manifests (per-install state)
+chaos-manifest.json
+*.chaos-manifest.json
+
+# Backup files from installs
+*.osm-backup
+
+# Build/distribution artifacts
+dist/
+build/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Raw source images used for building (not redistributed; supply your own)
+assets/
