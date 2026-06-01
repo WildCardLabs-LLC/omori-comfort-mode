@@ -65,6 +65,13 @@ SPRITES = [
     ("img/animations/o_mannequin_mari.png", (960, 192), ("grid", 5, 1)),
     ("img/sv_actors/!battle_hanging.png", (2560, 480), "single"),
     ("img/enemies/!battle_hanging.png", (640, 480), "single"),
+    ("img/characters/BS_mannequins.png", (384, 256), ("grid", 4, 2)),
+    ("img/characters/BS_mannequins_2.png", (384, 256), ("grid", 4, 2)),
+    ("img/characters/[SF]Mannequin.png", (72, 141), "single"),
+    ("img/characters/[SF]Mannequin2.png", (72, 141), "single"),
+    ("img/characters/[SF]Mannequin3.png", (72, 141), "single"),
+    ("img/characters/[SF]Mannequin4.png", (72, 141), "single"),
+    ("img/characters/[SF]Mannequin5.png", (72, 141), "single"),
 
     # === SOMETHING: 60 rpgmvp sprites (Comfort Mode addition) ===
     ("img/animations/e_attack_something.png", (960, 192), "single"),
